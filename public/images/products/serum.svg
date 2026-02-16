@@ -1,0 +1,33 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B4513"/>
+      <stop offset="50%" stop-color="#A0522D"/>
+      <stop offset="100%" stop-color="#8B4513"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C5A028"/>
+      <stop offset="50%" stop-color="#F7E7CE"/>
+      <stop offset="100%" stop-color="#C5A028"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="#FDFBF7"/>
+  
+  <!-- Dropper Cap -->
+  <rect x="185" y="60" width="30" height="50" rx="3" fill="url(#goldGrad)" filter="url(#shadow)"/>
+  <rect x="195" y="40" width="10" height="20" fill="#333"/>
+  
+  <!-- Bottle -->
+  <rect x="160" y="110" width="80" height="180" rx="10" fill="url(#bottleGrad)" filter="url(#shadow)"/>
+  
+  <!-- Label with styling -->
+  <rect x="165" y="180" width="70" height="80" fill="#FFF" opacity="0.9"/>
+  <text x="200" y="215" font-family="serif" font-size="18" text-anchor="middle" fill="#333" letter-spacing="2" font-weight="bold">SERUM</text>
+  <text x="200" y="235" font-family="sans-serif" font-size="8" text-anchor="middle" fill="#666" letter-spacing="1">RADIANCE</text>
+
+  <!-- Reflection Highlight -->
+  <path d="M165 120 Q 170 120 170 280" stroke="white" stroke-width="2" opacity="0.3" fill="none"/>
+</svg>

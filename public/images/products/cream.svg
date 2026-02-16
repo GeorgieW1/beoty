@@ -1,0 +1,31 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F5F5"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E0E0E0"/>
+    </linearGradient>
+    <linearGradient id="lidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#F7E7CE"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="#FDFBF7"/>
+  
+  <!-- Jar Body -->
+  <path d="M110 200 L110 260 Q110 290 140 290 L260 290 Q290 290 290 260 L290 200 Z" fill="url(#jarGrad)" filter="url(#shadow)"/>
+  
+  <!-- Lid -->
+  <rect x="105" y="160" width="190" height="40" rx="5" fill="url(#lidGrad)" filter="url(#shadow)"/>
+  
+  <!-- Text Label on Jar -->
+  <text x="200" y="250" font-family="serif" font-size="24" text-anchor="middle" fill="#333" letter-spacing="2" font-weight="bold">CREAM</text>
+  <rect x="175" y="260" width="50" height="2" fill="#D4AF37"/>
+
+  <!-- Reflection -->
+  <path d="M120 210 Q 130 210 130 280" stroke="white" stroke-width="3" opacity="0.5" fill="none"/>
+</svg>

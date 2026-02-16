@@ -1,0 +1,33 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="oilGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="50%" stop-color="#FFEC8B"/>
+      <stop offset="100%" stop-color="#DAA520"/>
+    </linearGradient>
+     <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#333"/>
+      <stop offset="50%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#333"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" fill="#FDFBF7"/>
+  
+  <!-- Bottle Shape -->
+  <path d="M160 140 L160 260 Q160 290 200 290 Q240 290 240 260 L240 140 Q240 120 200 120 Q160 120 160 140 Z" fill="url(#oilGrad)" opacity="0.9" filter="url(#shadow)"/>
+  
+  <!-- Cap & Pump -->
+  <rect x="180" y="90" width="40" height="30" fill="url(#capGrad)"/>
+  <path d="M180 90 L160 90 L160 80 L200 80" stroke="#333" stroke-width="4" fill="none"/>
+  
+  <!-- Label Text directly on glass -->
+  <text x="200" y="210" font-family="serif" font-size="28" text-anchor="middle" fill="#FFF" letter-spacing="2" font-weight="bold" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.3);">OIL</text>
+  <text x="200" y="235" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#FFF" opacity="0.9" letter-spacing="1">PURE ELIXIR</text>
+
+  <!-- Glint highlight -->
+  <circle cx="220" cy="160" r="6" fill="white" opacity="0.6"/>
+  <path d="M170 150 Q 175 150 175 250" stroke="white" stroke-width="2" opacity="0.3" fill="none"/>
+</svg>
